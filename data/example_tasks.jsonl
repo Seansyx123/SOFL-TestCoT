@@ -1,0 +1,1 @@
+{"task_id": "demo_is_even", "benchmark": "demo", "language": "python", "requirement": "Write a function is_even(n) returning True if even.", "signature": "def is_even(n:int)->bool:", "sofl_cot": "pre: n is int\npost: result = (n % 2 == 0)", "oracle_tests": "assert is_even(2) is True\nassert is_even(3) is False"}

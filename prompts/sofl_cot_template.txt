@@ -1,0 +1,15 @@
+You are given a programming task. Produce:
+(1) A SOFL-style reasoning trace with state/process, pre/postconditions,
+(2) The target function implementation ONLY, and
+(3) A minimal set of VALID / INVALID / BOUNDARY tests with expected outcomes
+derived directly from the SOFL postconditions (these act as oracles).
+
+# Requirement
+{requirement}
+
+# SOFL Chain of Thought (fill):
+{sofl_cot_stub}
+
+# IMPORTANT
+- Keep code runnable.
+- Tests must be executable (assert-style or simple runner spec below).

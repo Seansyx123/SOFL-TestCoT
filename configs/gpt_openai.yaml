@@ -1,0 +1,10 @@
+model: "gpt-4o-mini"
+provider: "openai"
+temperature: 0.2
+max_tokens: 1024
+rate_limit_tps: 2
+self_test:
+  max_iters: 4
+  timeout_sec: 6
+  sandbox: "subprocess"
+seed: 42
